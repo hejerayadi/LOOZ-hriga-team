@@ -34,6 +34,12 @@ android {
             // TODO: Add your own signing config for the release build.
             // Signing with the debug keys for now, so `flutter run --release` works.
             signingConfig = signingConfigs.getByName("debug")
+            // No code shrinking (R8). Some plugins (shared_preferences, used
+            // by Supabase to keep the login) call Android/Kotlin classes by
+            // their name through JNI; R8 renamed them (kotlin.Unit -> j10),
+            // so the release app stayed on the splash screen forever.
+            isMinifyEnabled = false
+            isShrinkResources = false
         }
     }
 }

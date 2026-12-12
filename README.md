@@ -247,6 +247,8 @@ flutter run -d chrome --dart-define-from-file=.env
 
 ## Documentation
 
+- [docs/](docs/README.md): the project explained part by part (overview, IoT, mobile app, admin dashboard) and the
+  demo video preparation and script.
 - [PROJECT_STATUS.md](PROJECT_STATUS.md): everything in detail (status, setup, tests, demo, admin how-tos).
 - [docs/ml_features.md](docs/ml_features.md): how the 148 model features are computed from the sensors.
 - [docs/milestone3_own_model.md](docs/milestone3_own_model.md): comparison of the photo-diagnosis models, and the

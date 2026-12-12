@@ -1,14 +1,21 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
-    <!-- Supabase (login, community, photos): the release app needs it too
-         (the debug and profile apps have their own copy of this line).
-         No camera or storage permission: the photos of the community are
-         taken with the phone's camera app and chosen with Android's photo
-         picker (image_picker), which need none. -->
+    <!-- Supabase (login, community, photos, diagnosis, voice): the release
+         app needs it too (the debug and profile apps have their own copy of
+         this line). -->
     <uses-permission android:name="android.permission.INTERNET"/>
+    <!-- Photos (community post, plant diagnosis): image_picker opens the
+         phone's camera app. Because this line is here, image_picker asks the
+         farmer for the camera the first time (it does that by itself).
+         The gallery uses Android's photo picker: no storage permission. -->
+    <uses-permission android:name="android.permission.CAMERA"/>
     <!-- The voice assistant "لوز": the microphone (asked the first time). -->
     <uses-permission android:name="android.permission.RECORD_AUDIO"/>
+    <!-- The app still installs on a phone without a camera or microphone
+         (those parts then just do not work). -->
+    <uses-feature android:name="android.hardware.camera" android:required="false"/>
+    <uses-feature android:name="android.hardware.microphone" android:required="false"/>
     <application
-        android:label="looz_mobile"
+        android:label="Looz"
         android:name="${applicationName}"
         android:icon="@mipmap/ic_launcher">
         <activity

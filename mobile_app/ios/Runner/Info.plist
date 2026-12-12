@@ -30,6 +30,8 @@
 	     language, not the app's: so both languages in one text. -->
 	<key>NSCameraUsageDescription</key>
 	<string>يستخدم لوز الكاميرا لتصوير صورة منشورك. / Looz utilise l'appareil photo pour la photo de votre publication.</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>يستخدم لوز الميكروفون لتتحدّث مع المساعد الصوتي. / Looz utilise le micro pour parler avec l'assistant vocal.</string>
 	<key>NSPhotoLibraryUsageDescription</key>
 	<string>يستخدم لوز صورك لتختار صورة منشورك. / Looz utilise vos photos pour choisir la photo de votre publication.</string>
 	<key>UIApplicationSceneManifest</key>
